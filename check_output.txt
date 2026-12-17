@@ -1,0 +1,14 @@
+python3 -IB submission/check.py source.tar
+Exact identity at 231691/250000 positive blocks [106, 85, 54, 26, 9, 47, 26, 64, 44, 22, 8]
+All original Gram blocks exceed 10^-8 I
+560 coordinates, 560 monomials; all 36 required choices covered
+2 C^t C - I positive: 100 components, largest 16
+Coercivity constant 10^-13 verified
+
+python3 -IB submission/audit.py source.tar
+Positive characteristic coefficients for 11 shifted Gram blocks
+560 coordinates in 25 multidegrees: row Gram checks passed
+8 ordered third derivatives and scaled lower jets matched, including p=0 limit
+Zero orders 2 and 4: moment integrands have powers -2 and +2
+Fold derivatives, integral majorant and area budget passed
+Four high-mode trials: squared tail 1/2; testing error exactly 1/(4m)
